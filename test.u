@@ -1,0 +1,33 @@
+
+use print
+
+class entity {
+    entity()
+    ~entity()
+
+    fn hello()
+        std::print("hi!")
+
+}
+
+
+// not a good example, but this is how you do a struct
+#define class private
+class secret_data {
+    int static hey = 0
+}
+
+fn main() -> int
+    // this is mutable
+    entity var Entity = entity()
+
+    // this isn't mutable
+    entity let Entity2 = entity()
+
+    // this one is a bit weird, this is a sort of pointer
+    entity smart Entity3 = entity()
+    // so, a smart variable, acts like a unique / smart pointer in C++ except it has saftey like in rust, so, its more like how rust does it,
+    // but with an auto borrower
+
+    entity.hello()
+    return 0
